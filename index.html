@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilos/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" 
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <title>Phia</title>
+</head>
+
+<body>
+    
+  <header>
+   <div class="container">
+  <!--buscador-->
+  <div class="row">
+     <div class="col-5  col-md-4 col-lg-6" > 
+        <nav class="navbar">
+        <form class="buscador d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Buscar" aria-label="Search">
+        </form>
+        </nav> 
+      </div>  
+      <div class="col-2 col-md-2 col-lg-1 boton-buscador">
+          <button class="btn" type="submit">Buscar</button>
+      </div>     
+       
+
+
+<div class="col-3 col-md-4 col-lg-3 caja-logo" ><a href="#"><img src="imagenes/logo-phia.png" alt="logo-phia" width="117" height="53"></a></div>
+
+<div class="col-lg-1 col-md-1 d-none d-md-block caja-iconos"><a href="#"><img src="iconos/usuario.png" alt="usuario" width="45" height="45"> </a></div> <!--dos divs, uno  para cada icono, que se ocultan en chico-->
+<div class="col-lg-1 col-md-1 d-none d-md-block caja-iconos"><a href="#"><img src="iconos/bolsa.png" alt="bolsa" width="45" height="45"> </a></div>  <!--dos divs, uno  para cada icono, que se ocultan en chico-->
+
+  
+
+
+<!--menu hambuerguesa-->
+<div class="col-sm-2 d-lg-none d-md-none"> <!-- oculta el menu en dispositivos grandes y medianos-->
+<nav class="navbar fondo-menuHamb">
+  <div class="container">
+   <a class="navbar-brand" href="#"></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="offcanvasNavbarLabel"><a href="index.html">Inicio</a></h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+
+       <div class="offcanvas-body">
+      <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+          <li class="nav-item"> <a class="nav-link active" aria-current="page" href="paginas/contacto.html">Contacto</a></li>
+          <li class="nav-item"><a class="nav-link" href="https://www.instagram.com/phia_jewelryy/?igsh=MTB3cWpocno5NHR5cQ%3D%3D&utm_source=qr#">Nuestro Instagram</a> </li>
+      
+     
+      
+          <li class="nav-item dropdown" >
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Productos</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="paginas/Anillos.html">Anillos</a></li>
+              <li><a class="dropdown-item" href="paginas/Cadenas.html">Cadenas</a></li>
+              <li><a class="dropdown-item" href="paginas/Aros.html">Aros</a></li>
+              <li><a class="dropdown-item" href="paginas/Pulseras.html">Pulseras</a></li>
+            </ul>
+          </li>
+       </ul>
+       </div>
+        
+      </div>
+    </div>
+</nav>
+</div><!--cierra el div del navegador-->
+
+</div><!--cierra el .row del buscador e iconos-->
+
+
+
+
+ <div class="row"><!--oculta el menu en dispositivos  chicos-->
+     <nav>
+        <div class="col  d-none d-md-block">
+      <ul class=" justify-content-center">
+      <li><a href="paginas/Anillos.html">Anillos</a></li>
+      <li><a href="paginas/Cadenas.html">Cadenas</a></li>
+      <li><a href="paginas/Aros.html">      Aros</a></li>
+      <li><a href="paginas/Pulseras.html">Pulseras</a></li>
+      <li><a href="paginas/contacto.html">Contacto</a></li>
+      <li><a href="https://www.instagram.com/phia_jewelryy/?igsh=MTB3cWpocno5NHR5cQ%3D%3D&utm_source=qr#">Nuestro Instagram</a></li>
+     </ul> 
+        </div>
+    </nav>
+    
+</div> <!--cierra el row del nav-->
+</div><!--cierra container general de todo el header-->
+</header>
+
+<main>
+  <section>
+        <h1 class="dorado">
+            Destacados
+        </h1>
+
+        <!-- comienza el carrusel-->
+         <div class="container">
+         <div class="row">
+         <div class="col-lg-3 col-md-2 col-sm-block"></div>
+
+<div class="caja-carrusel col-lg-6 col-md-8 col-sm-12">
+
+  <div id="carouselExampleCaptions" class="carousel slide">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    </div>
+    <div class="carousel-inner">
+
+      <div class="carousel-item active">
+        <img src="imagenes/destacados/anillo1.png" class="d-block w-100  img-fluid" alt="anilo" width="448" height="624">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>Anillo gota</h5>
+          <p>$25.000,00</p>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+
+        <img src="imagenes/destacados/aro1.png" class="d-block w-100 img-fluid" alt="aro" width="448" height="624">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>Aro Bond Gold</h5>
+          <p>$34.900,00</p>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <img src="imagenes/destacados/cadena1.png" class="d-block w-100 img-fluid" alt="Cadena" width="448" height="624">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>Cadena Olivia</h5>
+          <p>$49.900,00</p>
+        </div>
+      </div>
+
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+
+  <div class="col-lg-3 col-md-2 col-sm-block"></div>
+
+</div><!-- cierra el carrusel-->
+</div><!-- cierra el cont row-->
+</div> <!-- cierra el container-->
+</section>
+
+
+<section>
+<h2 class="dorado">Novedades</h2>
+
+ <div class="container-fluid">
+  <div class="caja-cartas-novedades">
+
+  <div class="row">
+<div class="col-lg-3 col-md-6 caja-novedades">
+  <img src="imagenes/novedades/anillo2.png" class="img-fluid"  alt="anillo" width="240" height="320" >
+  <div class="card-body">
+    <h5 class="card-title">Anillo Segovia</h5>
+    <p class="card-text">$30.900,00</p>
+    <a href="#" class="btn">Comprar</a>
+  </div>
+</div>
+  
+<div class="col-lg-3 col-md-6 caja-novedades">
+  <img src="imagenes/novedades/aro2.png" class="img-fluid" alt="aro" width="240" height="320">
+  <div class="card-body">
+    <h5 class="card-title">Aro Segovia</h5>
+    <p class="card-text">$49.900,00</p>
+    <a href="#" class="btn ">Comprar</a>
+  </div>
+</div>
+
+<div class="col-lg-3 col-md-6 caja-novedades">
+  <img src="imagenes/novedades/cadena2.png" class="  img-fluid" alt="cadena" width="240" height="320">
+  <div class="card-body">
+    <h5 class="card-title">Cadena Milan White</h5>
+    <p class="card-text">$34.900,00</p>
+    <a href="#" class="btn">Comprar</a>
+  </div>
+</div>
+
+<div class="col-lg-3 col-md-6 caja-novedades">
+  <img src="imagenes/novedades/pulsera2.png" class=" img-fluid" alt="pulsera" width="240" height="320">
+  <div class="card-body">
+    <h5 class="card-title">Pulsera Alicia</h5>
+    <p class="card-text">$42.900,00</p>
+    <a href="#" class="btn">Comprar</a>
+  </div>
+</div>
+  </div> <!-- cierra .row -->
+
+  </div><!--cierra el caja-cartas-novedades-->
+  </div><!-- container-->
+ 
+
+</section>
+</main>
+
+<footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+ integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</footer>
+
+</body>
+</html>
